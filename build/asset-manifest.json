@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/static/css/main.5f5c76e8.css",
+    "main.js": "/static/js/main.6c864c5d.js",
+    "static/js/453.f9158d5f.chunk.js": "/static/js/453.f9158d5f.chunk.js",
+    "static/media/TwemojiMozilla.ttf": "/static/media/TwemojiMozilla.c993f93bd40b647e0b38.ttf",
+    "static/media/student-profile-pics.png": "/static/media/student-profile-pics.94ab3bfc8bc6d82a9ffd.png",
+    "static/media/memberupgrade-hero-img.svg": "/static/media/memberupgrade-hero-img.5d07ab7cd0f7c5d5bdcd61f9320ad9b5.svg",
+    "static/media/loginncs.png": "/static/media/loginncs.b4a02d2e646922bc5ca7.png",
+    "static/media/paystackLogo.svg": "/static/media/paystackLogo.c88f80c7ce9630d5bf02592874f44633.svg",
+    "static/media/default-std-profile1.png": "/static/media/default-std-profile1.fc04cee99299be115f4f.png",
+    "static/media/ncs-logo.svg": "/static/media/ncs-logo.503ad94082f2ef9874d2f235afa36ee5.svg",
+    "static/media/remita-logo.svg": "/static/media/remita-logo.b3f29cfafc5d260d463323c1507e69fd.svg",
+    "static/media/student-hero-img.svg": "/static/media/student-hero-img.ec29e2f53dead445ee0f686de30fcc2f.svg",
+    "static/media/change-password-img.svg": "/static/media/change-password-img.83f336a0c6cac57c9e6e3b2a9e4dc657.svg",
+    "static/media/user-empty-img.svg": "/static/media/user-empty-img.147b5bc8c7e749dead10e1df11f5127f.svg",
+    "index.html": "/index.html",
+    "main.5f5c76e8.css.map": "/static/css/main.5f5c76e8.css.map",
+    "main.6c864c5d.js.map": "/static/js/main.6c864c5d.js.map",
+    "453.f9158d5f.chunk.js.map": "/static/js/453.f9158d5f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5f5c76e8.css",
+    "static/js/main.6c864c5d.js"
+  ]
+}

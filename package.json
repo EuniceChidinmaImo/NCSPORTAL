@@ -1,0 +1,70 @@
+{
+  "name": "icsan-membership-portal",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@chakra-ui/icons": "^2.1.1",
+    "@chakra-ui/react": "^2.7.1",
+    "@emotion/react": "^11.11.1",
+    "@emotion/styled": "^11.11.0",
+    "@reduxjs/toolkit": "^1.9.5",
+    "@testing-library/jest-dom": "^5.16.5",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/user-event": "^13.5.0",
+    "axios": "^1.4.0",
+    "chakra-react-select": "^4.7.6",
+    "date-fns": "^2.30.0",
+    "formik": "^2.4.3",
+    "framer-motion": "^10.12.22",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^3.0.4",
+    "lottie-react": "^2.4.0",
+    "react": "^18.2.0",
+    "react-country-state-city": "^1.1.12",
+    "react-date-range": "^1.4.0",
+    "react-dom": "^18.2.0",
+    "react-export-table-to-excel": "^1.0.6",
+    "react-icons": "^4.10.1",
+    "react-multi-email": "^1.0.23",
+    "react-paystack": "^5.0.0",
+    "react-rating": "^2.0.5",
+    "react-redux": "^8.1.1",
+    "react-router-dom": "^6.14.1",
+    "react-scripts": "^5.0.1",
+    "react-select": "^5.8.0",
+    "react-slick": "^0.29.0",
+    "react-to-print": "^2.15.1",
+    "recharts": "^2.7.2",
+    "redux-persist": "^6.0.0",
+    "slick-carousel": "^1.8.1",
+    "web-vitals": "^2.1.4",
+    "yup": "^1.2.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@babel/plugin-proposal-private-property-in-object": "^7.21.11"
+  }
+}
